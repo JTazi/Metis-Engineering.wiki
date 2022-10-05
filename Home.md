@@ -1,5 +1,7 @@
 The purpose of this project is to work through the data pipeline from data acquisition to application and model deployment. It consists of three parts:
 
+Application: https://jtazi-metis-engineering-test-st-t6kf3o.streamlitapp.com/#card-image
+
 Code: see repository
 
 Paper:
