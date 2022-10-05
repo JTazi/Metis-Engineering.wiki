@@ -6,5 +6,4 @@ Paper:
 [METIS_Engineering_John_tazioli.pdf](https://github.com/JTazi/Metis-Engineering/files/9718428/METIS_Engineering_John_tazioli.pdf)
 
 Presentation:
-
-
+[METIS_Engineering_John_tazioli.pptx](https://github.com/JTazi/Metis-Engineering/files/9719178/METIS_Engineering_John_tazioli.pptx)
